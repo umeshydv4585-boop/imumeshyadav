@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Umesh Yaduvanshi</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-align: center;
+      background: black;
+    }
+
+    /* Background video */
+    video#bg-video {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    .overlay {
+      background: rgba(0, 0, 0, 0.65);
+      padding: 30px;
+      border-radius: 16px;
+      display: inline-block;
+      margin: 40px auto;
+      max-width: 800px;
+    }
+
+    img.profile {
+      width: 170px;
+      height: 170px;
+      border-radius: 50%;
+      border: 5px solid #00bfff;
+      margin-bottom: 25px;
+    }
+
+    h1 {
+      font-size: 34px;
+      margin: 10px 0 20px 0;
+      letter-spacing: 1px;
+    }
+
+    h2 {
+      font-size: 26px;
+      margin-bottom: 12px;
+      border-bottom: 2px solid #00bfff;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+      margin: 5px 0 20px 0;
+    }
+
+    .section {
+      margin: 30px 0;
+    }
+
+    /* Buttons */
+    .pay-button-wrapper {
+      display: inline-block;
+      margin: 12px;
+    }
+
+    .pay-button {
+      position: relative;
+      padding: 14px 36px;
+      font-size: 16px;
+      font-weight: bold;
+      color: #fff;
+      background: linear-gradient(135deg, #1e90ff, #00bfff);
+      border: none;
+      border-radius: 40px;
+      cursor: pointer;
+      overflow: hidden;
+      box-shadow: 0 0 10px #1e90ff;
+      z-index: 1;
+      transition: transform 0.2s;
+    }
+
+    .pay-button:hover {
+      transform: scale(1.05);
+    }
+
+    .pay-button::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -75%;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(
+        to right,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.6) 50%,
+        rgba(255, 255, 255, 0) 100%
+      );
+      transform: skewX(-20deg);
+      animation: glow-move 2s linear infinite;
+      z-index: 2;
+    }
+
+    @keyframes glow-move {
+      0% { left: -75%; }
+      100% { left: 125%; }
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 40px;
+      font-size: 14px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <!-- Background video -->
+  <video autoplay muted loop id="bg-video">
+    <source src="video_2025-08-29_19-10-28.mp4" type="video/mp4">
+  </video>
+
+  <div class="overlay">
+    <!-- Profile picture -->
+    <img src="photo_2025-08-27_21-29-53.jpg" alt="Profile Picture" class="profile">
+
+    <h1>Hi! I'm Umesh Yaduvanshi</h1>
+    <p>
+      ɪ ᴀᴍ ᴀ ᴛʀᴜꜱᴛᴇᴅ ᴀɴᴅ ᴠᴇʀɪꜰɪᴇᴅ ꜱᴇʟʟᴇʀ ᴘʀᴏᴠɪᴅɪɴɢ ᴀ ᴡɪᴅᴇ ʀᴀɴɢᴇ ᴏꜰ ᴅɪɢɪᴛᴀʟ ꜱᴇʀᴠɪᴄᴇꜱ.<br>
+      ɪ ꜰᴏᴄᴜꜱ ᴏɴ ǫᴜᴀʟɪᴛʏ, ꜱᴀꜰᴇᴛʏ, ᴀɴᴅ ᴄᴜꜱᴛᴏᴍᴇʀ ꜱᴀᴛɪꜰꜰᴀᴄᴛɪᴏɴ.<br>
+      ᴍʏ ꜱᴇʀᴠɪᴄᴇꜱ ᴀʀᴇ ꜰᴀꜱᴛ, ʀᴇʟɪᴀʙʟᴇ, ᴀɴᴅ ᴀʟᴡᴀʏꜱ ᴀᴠᴀɪʟᴀʙʟᴇ.
+    </p>
+
+    <div class="section">
+      <h2>About Me</h2>
+      <p>
+        <b>Country:</b> India <br>
+        <b>Name:</b> Umesh Yaduvanshi <br>
+        <b>DOB:</b> 20.09.2008 <br>
+        <b>Username:</b> @JOCKERZ45 <br>
+        <b>School:</b> High School <br>
+        <b>Religion:</b> Hindu <br>
+        <b>Languages:</b> English, Hindi <br>
+        <b>Hobbies:</b> No Mattar
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>Skills</h2>
+      <p>
+        • Virtual Numbers Seller (Verification) <br>
+        • Social Media Promotion (All platforms) <br>
+        • Bot Making (Hacking, Chats, Reaction, Tracking) <br>
+        • Professional Editing
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>Contact Me</h2>
+      <div class="pay-button-wrapper">
+        <button class="pay-button" onclick="window.location.href='https://t.me/JOCKERZ45'">Telegram</button>
+      </div>
+      <div class="pay-button-wrapper">
+        <button class="pay-button" onclick="window.location.href='https://instagram.com/imumeshyadav1220'">Instagram</button>
+      </div>
+      <div class="pay-button-wrapper">
+        <button class="pay-button" onclick="window.location.href='https://twitter.com/umeshyadav4585'">Twitter</button>
+      </div>
+      <div class="pay-button-wrapper">
+        <button class="pay-button" onclick="window.location.href='mailto:umeshydv4585@gmail.com'">Email</button>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      © 2025 Umesh. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
+
